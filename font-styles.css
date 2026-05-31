@@ -1,0 +1,98 @@
+.lang-btn .eng-text {
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+
+
+
+.nav-text {
+    color: #b3b3b3;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.nav-text2 {
+    color: #b3b3b3;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.main-text1 {
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.main-text2 {
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.black-text {
+    color: black;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.sblack-text {
+    color: black;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.bottom-text {
+    color: #b3b3b3;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.bottom-text2 {
+    color: white;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.bottom-textf {
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.bottom-text3 {
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 2px;
+}
+
+.head-text {
+    color: white;
+    font-size: 32px;
+    font-weight: 700;
+    padding: 0 20px;
+}
+
+.song-text {
+    color: white;
+    font-weight: 800;
+    font-size: 96px;
+}
+
+
+/* CARDS FONT */
+
+.card-text {
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.card-n-text {
+    color: #b3b3b3;
+    font-size: 14px;
+    font-weight: 400;
+}

@@ -1,0 +1,91 @@
+@media (0 <=width <=435px) {
+    .container {
+        align-items: center;
+    }
+
+    .in-container {
+        justify-content: center;
+    }
+
+    .navbar {
+        justify-content: center;
+        column-gap: 10px;
+    }
+
+    .card-cont {
+        height: 65%;
+        justify-content: center;
+    }
+
+    .navbar ul {
+        display: none;
+    }
+
+    .right {
+        width: 90%;
+        height: 100%;
+    }
+
+    .left {
+        display: none;
+    }
+
+    .leftnav .logo {
+        margin-left: 10px;
+    }
+
+    .leftnav .homebg {
+        margin-left: 10px;
+    }
+
+    .navbar {
+        width: 100%;
+    }
+
+    .navbar .search-container {
+        width: 250px;
+        height: 50px;
+    }
+
+    .header {
+        margin-top: 20px;
+    }
+
+    .vol-controls {
+        display: none;
+    }
+
+    .player-cont {
+        margin: 0;
+    }
+
+    .player-in {
+        padding: 0;
+        width: 100%;
+        height: 150px;
+    }
+
+    .btns {
+        gap: 0px;
+        position: relative;
+        top: 50px;
+    }
+    .seekbar {
+        position: relative;
+        top: 50px;
+    }
+    .bg-any {
+        justify-content: start;
+    }
+}
+
+
+
+
+
+
+@media (436px<=width <=768px) {
+    .rightnav-left-sec {
+        display: none;
+    }
+}
