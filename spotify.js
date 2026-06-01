@@ -120,7 +120,7 @@ function playSong(index) {
     audio.src = songs[currentSongIndex].file;
     audio.play();
 
-    playBtn.children[0].innerHTML = `<img src="pause.svg" alt="img">`;
+    playBtn.children[0].innerHTML = `<img src="svg/pause.svg" alt="img">`;
 
     updateSongInfo();
     highlightActiveCard();
@@ -131,10 +131,10 @@ function playSong(index) {
 playBtn.addEventListener("click", () => {
     if (audio.paused) {
         audio.play();
-        playBtn.children[0].innerHTML = `<img src="pause.svg" alt="img">`;
+        playBtn.children[0].innerHTML = `<img src="svg/pause.svg" alt="img">`;
     } else {
         audio.pause();
-        playBtn.children[0].innerHTML = `<img src="play.svg" alt="img">`;
+        playBtn.children[0].innerHTML = `<img src="svg/play.svg" alt="img">`;
     }
 });
 
